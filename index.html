@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Елия става на 6</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Русалско парти на 15 януари 2027 от 18:30 в Sofia Ring Mall. Отвори поканата и докосни вълшебната мида!">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Елия става на 6! 🧜‍♀️">
+<meta property="og:description" content="Русалско парти на 15 януари 2027 от 18:30 в Sofia Ring Mall. Отвори поканата и докосни вълшебната мида!">
+<meta property="og:image" content="https://hubdimov.github.io/elia/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://hubdimov.github.io/elia/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--panel:light-dark(#fffaf7e6,#062f3ae6);--ink:light-dark(#163a40,#effdfb);--soft:light-dark(#e3f6f4,#0c4753);--teal:#0b7f86;--coral:#ff4f7e;--gold:#ffc65c;--deep:#06424d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:#0b6c78;color:var(--ink);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;line-height:1.1;margin:0}
+.btn{font:800 16px Nunito,sans-serif;min-height:50px;border:0;border-radius:999px;padding:12px 24px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:#fff;background:linear-gradient(180deg,#ff7aa0,#ff4f7e);box-shadow:0 6px 0 #c92f5c,0 10px 20px #0003;transition:transform .15s}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #c92f5c}
+.btn.t{background:linear-gradient(180deg,#22b3b3,#0b7f86);box-shadow:0 6px 0 #075a60,0 10px 20px #0003}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+
+</style>
+</head>
+<body>
+
+<style>
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.rays{position:absolute;left:-20%;right:-20%;top:-10%;height:90%;pointer-events:none;z-index:0;background:repeating-conic-gradient(from 170deg at 50% -10%,#ffffff00 0 6deg,#ffffff1c 8deg 11deg,#ffffff00 13deg 20deg);mask:linear-gradient(#000,transparent);-webkit-mask:linear-gradient(#000,transparent);animation:sway 9s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(4deg) translateX(3%)}}
+#mute{position:fixed;top:12px;right:12px;z-index:6;width:48px;height:48px;border-radius:50%;border:0;background:#ffffff40;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;cursor:pointer;display:none;place-items:center}
+#mute svg{width:24px;height:24px}
+</style>
+<style>
+#stage{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+#bg{position:absolute;inset:0;z-index:0;background:url(bg.webp) center top/cover no-repeat;animation:drift 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{0%{transform:scale(1) translate(0,0)}50%{transform:scale(1.06) translate(-1.5%,1%)}100%{transform:scale(1.03) translate(1.5%,-1%)}}
+#caus{position:absolute;inset:0;z-index:0;pointer-events:none;mix-blend-mode:screen;opacity:.35;background:radial-gradient(ellipse 60px 22px at 20% 30%,#fff8,transparent 70%),radial-gradient(ellipse 80px 26px at 70% 20%,#fff7,transparent 70%),radial-gradient(ellipse 50px 18px at 45% 55%,#fff6,transparent 70%),radial-gradient(ellipse 70px 24px at 85% 65%,#fff6,transparent 70%),radial-gradient(ellipse 60px 20px at 10% 75%,#fff5,transparent 70%);background-size:340px 300px;animation:caus 14s linear infinite}
+#caus+#caus{opacity:.25;background-size:460px 380px;animation-duration:21s;animation-direction:reverse}
+@keyframes caus{to{background-position:340px 300px}}
+#fish{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.f{position:absolute;left:0;animation:swim linear forwards}
+.f img{display:block;height:100%;width:auto;animation:wig .6s ease-in-out infinite alternate}
+.f.l img{transform:scaleX(-1)}
+@keyframes swim{from{transform:translateX(var(--a))}to{transform:translateX(var(--b))}}
+@keyframes wig{to{translate:0 5px;rotate:2deg}}
+</style>
+<div id="stage" aria-hidden="true"><div id="bg"></div>
+<div id="caus" aria-hidden="true"></div><div id="caus" aria-hidden="true"></div>
+<div id="fish" aria-hidden="true"></div>
+<div class="rays"></div></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="mute" aria-label="Изключи музиката"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path id="slash" d="M3 3l18 18" stroke="#fff" stroke-width="2.5" style="display:none"/></svg></button>
+
+<style>
+#intro{position:relative;z-index:2;width:100%;height:100svh;min-height:520px;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;align-items:center;gap:4px;padding:18px 12px 22px;text-align:center;color:#fff;transition:opacity .8s,transform .8s}
+#intro.gone{opacity:0;transform:scale(1.15);pointer-events:none}
+#intro .pre{font:900 13px Nunito,sans-serif;letter-spacing:.02em;background:#ffffff30;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:8px 16px;border-radius:999px}
+#intro h1{font-size:clamp(28px,7.6vw,44px);text-shadow:0 2px 0 #0a5f6b,0 0 24px #ffffffaa;margin:6px 0 0}
+#intro .head{display:flex;flex-direction:column;align-items:center}
+#shell{position:relative;display:block;margin:0 auto;width:min(92vw,58svh,460px);aspect-ratio:1;border:0;background:none;padding:0;cursor:pointer;animation:float 3.2s ease-in-out infinite}
+#shell::before{content:"";position:absolute;inset:-12%;border-radius:50%;background:radial-gradient(circle,#fff6 0,#ffd6ea55 35%,transparent 65%);animation:glow 2s ease-in-out infinite}
+#shell i{position:absolute;inset:0;background:url(shell.webp) center/contain no-repeat;filter:drop-shadow(0 14px 22px #00303a66)}
+#shell.open i{animation:bloom .9s cubic-bezier(.3,.7,.3,1) forwards}
+@keyframes bloom{0%{transform:scale(1);filter:drop-shadow(0 14px 22px #00303a66) brightness(1)}30%{transform:scale(1.1);filter:drop-shadow(0 0 40px #fff) brightness(1.45)}100%{transform:scale(1.35);opacity:0;filter:drop-shadow(0 0 60px #fff) brightness(2) blur(8px)}}
+#shell::after{content:"";position:absolute;left:50%;top:50%;width:30%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;border:6px solid #fff;opacity:0;pointer-events:none}
+#shell.open::after{animation:ring .9s .15s ease-out forwards}
+@keyframes ring{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(3.4)}}
+#pearl{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:1;border-radius:50%;translate:-50% -50%;scale:0;background:radial-gradient(circle at 34% 30%,#fff 0 12%,#fdf4ff 30%,#e7d5ff 62%,#b9a2e6);box-shadow:0 0 40px 18px #fff9,0 0 120px 40px #ffd6ea;transition:scale .6s .1s cubic-bezier(.3,1.6,.5,1)}
+#shell.shake{animation:shake .5s 2}
+#shell.open #pearl{scale:1}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes glow{50%{opacity:.4;transform:scale(.9)}}
+@keyframes shake{20%{transform:rotate(-6deg)}40%{transform:rotate(6deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(3deg)}}
+.hint{margin:0;font:900 19px Nunito,sans-serif;background:#0a5f6b99;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:10px 20px;border-radius:999px;animation:pulse 1.5s ease-in-out infinite;margin-top:8px}
+.hint svg{width:22px;height:22px;vertical-align:-4px}
+@keyframes pulse{50%{opacity:.5;transform:scale(.96)}}
+#flash{position:fixed;inset:0;z-index:4;pointer-events:none;background:radial-gradient(circle,#fff,#fff0 70%);opacity:0;transition:opacity .5s}
+#flash.on{opacity:1}
+</style>
+<section id="intro">
+  <div class="head"><span class="pre">Вълшебно писмо от морето</span>
+  <h1>Малката русалка те кани!</h1></div>
+  <button id="shell" aria-label="Отвори вълшебната мида">
+    <i></i><span id="pearl"></span>
+  </button>
+  <p class="hint"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg> Докосни мидата <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></p>
+</section>
+<div id="flash"></div>
+
+<style>
+main{position:relative;z-index:2;display:none;max-width:540px;margin:0 auto;padding:20px 14px 60px}
+main.show{display:block}
+.panel{width:100%;background:var(--panel);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:36px;padding:24px 20px;margin-bottom:22px;box-shadow:0 18px 50px #00303a55;border:2px solid #ffffff99;text-align:center}
+main.show .panel{animation:rise .9s cubic-bezier(.3,1.4,.5,1) backwards}
+main.show .panel:nth-child(2){animation-delay:.25s}main.show .panel:nth-child(3){animation-delay:.4s}main.show .panel:nth-child(4){animation-delay:.55s}main.show .panel:nth-child(5){animation-delay:.7s}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.panel h2{font-size:clamp(26px,7vw,32px);color:var(--coral);margin-bottom:6px}
+.panel p{margin:0 0 14px}
+</style>
+<main id="main">
+
+<style>
+#hero{padding-top:6px;overflow:hidden}
+.mer{width:min(88%,380px);aspect-ratio:3/4;margin:0 auto -6px;-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
+.mer video{width:100%;height:100%;object-fit:cover;display:block;background:#f4f3f1}
+.name{font-size:clamp(64px,20vw,96px);background:linear-gradient(100deg,#ff4f7e,#ff8a5c 30%,#ffc65c 50%,#ff8a5c 70%,#ff4f7e);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite;padding:0 10px}
+@keyframes shine{to{background-position:200% 0}}
+.age{display:flex;align-items:center;justify-content:center;gap:12px;font:900 22px Nunito,sans-serif;margin:4px 0 12px}
+.six{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:400 52px/1 Pacifico,cursive;color:#fff;background:radial-gradient(circle at 32% 28%,#8ff0ea,#16a7a8 55%,#0b6c78);box-shadow:inset -6px -8px 0 #0004,inset 6px 6px 10px #fff8,0 8px 18px #0b6c7866;animation:spin 6s ease-in-out infinite}
+@keyframes spin{50%{transform:rotate(8deg) scale(1.06)}}
+.lead{font-size:19px}
+.facts{display:grid;gap:10px;margin:18px 0;text-align:start}
+.fact{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:22px;padding:12px 16px}
+.fact .ic{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 3px 8px #0b6c7833}
+.fact svg{width:26px;height:26px}
+.fact b{display:block;font-size:19px;font-weight:900}
+.fact span{font-size:14px;opacity:.75}
+.rs{margin:-6px 0 8px}
+.btn.wa{background:linear-gradient(180deg,#3ad37a,#1fa855);box-shadow:0 6px 0 #157a3d,0 10px 20px #0003}
+.btn.vb{background:linear-gradient(180deg,#8f6ff0,#6a4bd1);box-shadow:0 6px 0 #4b329c,0 10px 20px #0003}
+.rsn{font-size:14px;opacity:.75;margin:0 0 18px!important}
+.rsvp{font:400 clamp(22px,6vw,27px)/1.25 Pacifico,cursive;color:var(--coral);margin:4px 0 16px!important}
+.today{font:400 clamp(30px,8vw,40px)/1.2 Pacifico,cursive;color:var(--coral);margin:0 0 10px;animation:shine 4s linear infinite}
+.cdt{font:900 14px Nunito,sans-serif;opacity:.7;margin-bottom:6px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 20px}
+.cd div{background:linear-gradient(180deg,#1aa9aa,#0a6872);color:#fff;border-radius:20px;padding:10px 2px 8px;box-shadow:inset 0 3px 0 #ffffff40}
+.cd b{display:block;font:900 28px/1.1 Nunito,sans-serif}
+.cd span{font-size:13px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+</style>
+<section class="panel" id="hero">
+  <div class="mer"><video id="eliaVid" src="elia.mp4" poster="elia.webp" autoplay muted loop playsinline preload="auto" aria-label="Елия като русалка маха с ръка"></video></div>
+  <h1 class="name">Елия</h1>
+  <div class="age"><span>навършва</span><span class="six">6</span><span>години!</span></div>
+  <p class="lead">Ела на <b>вълшебно русалско парти</b> с игри, торта и много морски изненади!</p>
+  <div class="facts">
+    <div class="fact"><span class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="23" rx="6" fill="#ff4f7e"/><rect x="3" y="12" width="26" height="17" rx="4" fill="#fff4f7"/><circle cx="10" cy="19" r="2.2" fill="#16a7a8"/><circle cx="16" cy="19" r="2.2" fill="#16a7a8"/><circle cx="22" cy="19" r="2.2" fill="#ffc65c"/></svg></span><div><b>15 януари 2027</b><span>петък</span></div></div>
+    <div class="fact"><span class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#16a7a8"/><path d="M16 9v7l5 3" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span><div><b>18:30 часа</b><span>не закъснявай за приключението</span></div></div>
+    <div class="fact"><span class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a9 9 0 0 1 9 9c0 7-9 17-9 17S7 19 7 12a9 9 0 0 1 9-9z" fill="#ff4f7e"/><circle cx="16" cy="12" r="3.5" fill="#fff"/></svg></span><div><b>Sofia Ring Mall</b><span>София</span></div></div>
+  </div>
+  <p class="rsn">Хвани вълшебните перли по-долу, за да потвърдиш, че идваш!</p>
+  <div class="cdt">До партито остават</div>
+  <div class="cd" id="cd" aria-label="Обратно броене до партито">
+    <div><b id="cdD">0</b><span>дни</span></div><div><b id="cdH">0</b><span>часа</span></div><div><b id="cdM">0</b><span>минути</span></div><div><b id="cdS">0</b><span>секунди</span></div>
+  </div>
+  <div class="acts">
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sofia+Ring+Mall" target="_blank" rel="noopener">Виж на картата</a>
+    <a class="btn t" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D0%A0%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%20%D0%B4%D0%B5%D0%BD%20%D0%BD%D0%B0%20%D0%95%D0%BB%D0%B8%D1%8F&amp;dates=20270115T163000Z/20270115T193000Z&amp;location=Sofia%20Ring%20Mall&amp;details=%D0%A0%D1%83%D1%81%D0%B0%D0%BB%D1%81%D0%BA%D0%BE%20%D0%BF%D0%B0%D1%80%D1%82%D0%B8!" target="_blank" rel="noopener">Добави в календара</a>
+  </div>
+</section>
+
+<style>
+#sea{position:relative;height:320px;border-radius:26px;overflow:hidden;background:url(bg.webp) center 70%/cover;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:inset 0 0 0 3px #ffffff80}
+.pearl{position:absolute;width:56px;height:56px;border-radius:50%;border:0;padding:0;cursor:pointer;background:radial-gradient(circle at 34% 30%,#fff 0 14%,#fdf4ff 32%,#e7d5ff 64%,#b9a2e6);box-shadow:0 0 18px 4px #fffc;transition:left 2s ease-in-out,top 2s ease-in-out,scale .3s;animation:tw 1.2s ease-in-out infinite alternate}
+@keyframes tw{to{box-shadow:0 0 28px 10px #ffe6f4}}
+.pearl.got{scale:0;pointer-events:none}
+.score{display:flex;justify-content:center;gap:6px;margin:14px 0 0}
+.score i{width:24px;height:24px;border-radius:50%;background:var(--soft);box-shadow:inset 0 2px 4px #0002;transition:background .3s}
+.score i.on{background:radial-gradient(circle at 34% 30%,#fff,#e7d5ff 60%,#b9a2e6);box-shadow:0 0 10px #ffd6ea}
+#win{display:none;margin-top:14px;font-size:18px}
+#win .rsvp{margin:16px 0 14px!important}
+#win .rsn{margin:14px 0 0!important}
+.cp{margin-top:10px;min-height:44px;border:0;background:none;color:var(--teal);font:800 15px Nunito,sans-serif;text-decoration:underline;cursor:pointer}
+#win b{display:block;font:400 30px Pacifico,cursive;color:var(--coral)}
+</style>
+<section class="panel" id="game">
+  <h2>Спаси перлите!</h2>
+  <p>Морската вълна е разпиляла 6 вълшебни перли. Хвани ги, преди да отплуват!</p>
+  <div id="sea" aria-label="Игра: докосни перлите"></div>
+  <div class="score" id="score"></div>
+  <div id="win" role="status"><b>Браво, русалке!</b>Перлите са спасени и ще донесат на Елия голям късмет.<p class="rsvp">Моля, потвърдете дали ще присъствате!</p><div class="acts rs"><a class="btn wa" href="https://wa.me/?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%B5%D0%B9%D1%82%D0%B5%21%20%D0%A9%D0%B5%20%D0%B4%D0%BE%D0%B9%D0%B4%D0%B5%D0%BC%20%D0%BD%D0%B0%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B4%D0%B5%D0%BD%20%D0%BD%D0%B0%20%D0%95%D0%BB%D0%B8%D1%8F%20%D0%BD%D0%B0%2015%20%D1%8F%D0%BD%D1%83%D0%B0%D1%80%D0%B8%20%D0%BE%D1%82%2018%3A30%20%D0%B2%20Sofia%20Ring%20Mall%21%20%D0%90%D0%B7%20%D1%81%D1%8A%D0%BC%3A%20" target="_blank" rel="noopener">Ще дойдем! (WhatsApp)</a></div><p class="rsn">Бутонът отваря WhatsApp с готово съобщение. Изберете ни от контактите и допишете името си.</p><button class="cp" id="cpBtn">Пишете ни във Viber? Копирай съобщението</button></div>
+</section>
+
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const still=false;
+
+/* particles */
+const cv=$('fx'),cx=cv.getContext('2d');let W=0,H=0,dpr=1;const P=[];
+function size(){dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',size);
+const cols=['#ffffff','#ffd6ea','#ffc65c','#8ff0ea','#ff8fb1','#e7d5ff'];
+function bubble(x,y){P.push({k:'b',x:x??Math.random()*W,y:y??H+20,r:3+Math.random()*12,vx:(Math.random()-.5)*.3,vy:-(.6+Math.random()*1.2),w:Math.random()*6,l:1})}
+function spark(x,y,n=40,pow=8){for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=Math.random()*pow;P.push({k:Math.random()<.5?'s':'c',x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-2,r:3+Math.random()*5,c:cols[i%cols.length],rot:Math.random()*6,l:1,d:.008+Math.random()*.01})}}
+function star(r){cx.beginPath();for(let i=0;i<8;i++){const rr=i%2?r*.38:r,a=i*Math.PI/4;cx.lineTo(Math.cos(a)*rr,Math.sin(a)*rr)}cx.closePath();cx.fill()}
+function loop(t){
+  cx.clearRect(0,0,W,H);
+  for(let i=P.length-1;i>=0;i--){const p=P[i];
+    if(p.k==='b'){p.y+=p.vy;p.x+=p.vx+Math.sin(t/600+p.w)*.3;
+      if(p.y<-30){P.splice(i,1);continue}
+      cx.globalAlpha=.75;cx.strokeStyle='#fff';cx.lineWidth=1.4;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.stroke();
+      cx.globalAlpha=.6;cx.fillStyle='#fff';cx.beginPath();cx.arc(p.x-p.r*.35,p.y-p.r*.35,p.r*.22,0,7);cx.fill();
+    }else{p.x+=p.vx;p.y+=p.vy;p.vy+=.12;p.vx*=.98;p.rot+=.1;p.l-=p.d;
+      if(p.l<=0||p.y>H+20){P.splice(i,1);continue}
+      cx.globalAlpha=Math.min(1,p.l*1.5);cx.fillStyle=p.c;cx.save();cx.translate(p.x,p.y);cx.rotate(p.rot);
+      if(p.k==='s')star(p.r*1.6);else{cx.beginPath();cx.arc(0,0,p.r,0,7);cx.fill()}cx.restore();
+    }}
+  cx.globalAlpha=1;requestAnimationFrame(loop);
+}
+if(!still){requestAnimationFrame(loop);setInterval(()=>{if(P.length<160)bubble()},450)}
+addEventListener('pointerdown',e=>{if(still)return;for(let i=0;i<4;i++)bubble(e.clientX+(Math.random()-.5)*30,e.clientY);spark(e.clientX,e.clientY,8,4)});
+
+/* swimming fish */
+const fishBox=$('fish');const FI=['fish1.webp','fish2.webp','fish3.webp'];
+function fish(){if(document.hidden)return;
+  const h=14+Math.random()*16,left=Math.random()<.5,y=10+Math.random()*75;
+  const f=document.createElement('div');f.className='f'+(left?' l':'');f.style.top=y+'%';f.style.height=h+'px';
+  f.style.setProperty('--a',left?(innerWidth+60)+'px':'-90px');f.style.setProperty('--b',left?'-90px':(innerWidth+60)+'px');
+  f.style.animationDuration=(10+Math.random()*10)+'s';f.style.opacity=.8+Math.random()*.2;
+  f.innerHTML=`<img src="${FI[Math.floor(Math.random()*3)]}" alt="">`;
+  fishBox.appendChild(f);f.addEventListener('animationend',e=>{if(e.target===f)f.remove()});
+}
+for(let i=0;i<3;i++)setTimeout(fish,i*900);setInterval(()=>{if(fishBox.querySelectorAll('.f').length<6)fish()},2400);
+
+/* music box: Happy Birthday */
+let ac,muted=false,master;
+const N={G4:392,A4:440,B4:493.9,C5:523.3,D5:587.3,E5:659.3,F5:698.5,G5:784};
+const song=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',2],['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',3]];
+function bell(f,t,d){const o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain();o.type='sine';o2.type='sine';o.frequency.value=f*2;o2.frequency.value=f*4.01;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.22,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+d+.9);
+  const g2=ac.createGain();g2.gain.value=.25;o.connect(g);o2.connect(g2);g2.connect(g);g.connect(master);o.start(t);o2.start(t);o.stop(t+d+1);o2.stop(t+d+1)}
+function play(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();master=master||ac.createGain();master.connect(ac.destination);master.gain.value=muted?0:1;ac.resume();
+  let t=ac.currentTime+.1;const b=.42;song.forEach(([n,l])=>{bell(N[n],t,l*b);t+=l*b});$('mute').style.display='grid'}catch(e){}}
+$('mute').addEventListener('click',e=>{e.stopPropagation();muted=!muted;if(master)master.gain.value=muted?0:1;$('slash').style.display=muted?'':'none';$('mute').setAttribute('aria-label',muted?'Включи музиката':'Изключи музиката')});
+
+/* open the shell */
+const shell=$('shell');let opened=false;
+function openShell(e){if(e&&e.preventDefault)e.preventDefault();
+  if(opened)return;opened=true;play();
+  shell.style.animation='none';
+  const r=shell.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+  shell.classList.add('open');spark(x,y,90,11);for(let i=0;i<30;i++)bubble(x+(Math.random()-.5)*160,y+40);
+  setTimeout(()=>{$('flash').classList.add('on');spark(x,y,120,14)},700);
+  setTimeout(()=>{$('intro').style.display='none';$('main').classList.add('show');try{$('eliaVid').play()?.catch(()=>{})}catch(e){};scrollTo(0,0);$('flash').classList.remove('on');startGame();
+    setTimeout(()=>{for(let i=0;i<5;i++)setTimeout(()=>spark(Math.random()*W,H*.3,40,9),i*220)},400)},1150);
+}
+shell.addEventListener('pointerdown',openShell);shell.addEventListener('click',openShell);
+
+/* countdown */
+const party=new Date('2027-01-15T18:30:00+02:00').getTime();
+const sofiaDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Sofia'}).format(new Date());
+const isDay=sofiaDay()==='2027-01-15',isAfter=sofiaDay()>'2027-01-15';
+if(isDay||isAfter){const c=document.querySelector('.cdt');c.className='today';c.textContent=isDay?'Днес е денят!':'Благодарим, че бяхте с нас!';if(isAfter){const h=document.querySelector('#hero .rsn');if(h)h.style.display='none'}}
+let done=false;
+function tick(){if(done)return;const d=Math.max(0,party-Date.now())/1000;
+  if(isAfter||!d){done=true;$('cd').innerHTML='<div style="grid-column:1/-1"><b>'+(isAfter?'Елия вече е на 6!':'Партито започна!')+'</b></div>';return}
+  $('cdD').textContent=Math.floor(d/86400);$('cdH').textContent=Math.floor(d%86400/3600);$('cdM').textContent=Math.floor(d%3600/60);$('cdS').textContent=Math.floor(d%60)}
+/* party day: confetti rain after the shell opens */
+function confettiRain(){for(let i=0;i<14;i++)setTimeout(()=>spark(Math.random()*W,-10,18,6),i*120)}
+if(isDay){const mo=new MutationObserver(()=>{if($('main').classList.contains('show')){mo.disconnect();confettiRain();setInterval(()=>{if(!document.hidden)confettiRain()},6000)}});mo.observe($('main'),{attributes:true})}
+tick();setInterval(tick,1000);
+
+/* pearl game */
+const sea=$('sea'),score=$('score');let got=0,mover;
+score.innerHTML='<i></i>'.repeat(6);
+function place(p){p.style.left=(4+Math.random()*76)+'%';p.style.top=(4+Math.random()*70)+'%'}
+function startGame(){
+  for(let i=0;i<6;i++){const p=document.createElement('button');p.className='pearl';p.setAttribute('aria-label','Перла');place(p);
+    p.addEventListener('click',e=>{e.stopPropagation();collect(p)});
+    sea.appendChild(p)}
+  if(!still)mover=setInterval(()=>sea.querySelectorAll('.pearl:not(.got)').forEach(place),2000);
+}
+function collect(p){if(p.classList.contains('got'))return;p.classList.add('got');
+      const r=p.getBoundingClientRect();spark(r.left+28,r.top+28,26,7);bell(N.C5*(1+got*.12),ac?ac.currentTime:0,.3);
+      score.children[got].classList.add('on');got++;
+      if(got===6){clearInterval(mover);sliding=false;sea.style.touchAction='auto';$('win').style.display='block';setTimeout(()=>$('win').scrollIntoView({behavior:'smooth',block:'center'}),350);for(let k=0;k<6;k++)setTimeout(()=>spark(Math.random()*W,H*.4,50,10),k*200)}
+}
+/* catch pearls by sliding a finger over them */
+let sliding=false;
+function sweep(e){const x=e.clientX,y=e.clientY;
+  sea.querySelectorAll('.pearl:not(.got)').forEach(p=>{const r=p.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;if((x-cx)**2+(y-cy)**2<44*44)collect(p)});
+  if(Math.random()<.35){bubble(x,y)}}
+sea.addEventListener('pointerdown',e=>{sliding=true;try{sea.setPointerCapture(e.pointerId)}catch(_){}sweep(e)});
+sea.addEventListener('pointermove',e=>{if(sliding||e.pointerType==='mouse'&&e.buttons)sweep(e)});
+['pointerup','pointercancel','pointerleave'].forEach(n=>sea.addEventListener(n,()=>sliding=false));
+const _bell=bell;bell=(f,t,d)=>{if(!ac)try{ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.connect(ac.destination)}catch(e){return}_bell(f,t||ac.currentTime,d)};
+
+
+
+$('cpBtn').addEventListener('click',e=>{e.stopPropagation();const m='Здравейте! Ще дойдем на рождения ден на Елия на 15 януари от 18:30 в Sofia Ring Mall! Аз съм: ';
+  const ok=()=>{$('cpBtn').textContent='Копирано! Постави го в чата с нас.'};
+  try{navigator.clipboard.writeText(m).then(ok,()=>{$('cpBtn').textContent=m})}catch(_){$('cpBtn').textContent=m}});
+}
+</script>
+</body>
+</html>
