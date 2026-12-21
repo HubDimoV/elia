@@ -109,7 +109,13 @@ main.show .panel:nth-child(2){animation-delay:.25s}main.show .panel:nth-child(3)
 <main id="main">
 
 <style>
-#hero{padding-top:6px;overflow:hidden}
+#hero{padding-top:6px;overflow:hidden;position:relative}
+.mer{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mer.pop{animation:mpop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes mpop{40%{transform:scale(1.06) rotate(-1.5deg)}}
+#hop{position:absolute;width:110px;left:0;top:0;pointer-events:none;opacity:0;z-index:3}
+#hop.go{animation:hop 1.3s ease-in-out}
+@keyframes hop{0%{opacity:0;transform:translate(var(--x0),var(--y0)) rotate(-35deg) scale(.7)}12%{opacity:1}50%{transform:translate(var(--xm),var(--ym)) rotate(0deg) scale(1)}88%{opacity:1}100%{opacity:0;transform:translate(var(--x1),var(--y0)) rotate(40deg) scale(.7)}}
 .mer{width:min(88%,380px);aspect-ratio:3/4;margin:0 auto -6px;-webkit-mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%);mask:radial-gradient(ellipse 50% 50% at 50% 50%,#000 72%,transparent 100%)}
 .mer video{width:100%;height:100%;object-fit:cover;display:block;background:#f4f3f1}
 .name{font-size:clamp(64px,20vw,96px);background:linear-gradient(100deg,#ff4f7e,#ff8a5c 30%,#ffc65c 50%,#ff8a5c 70%,#ff4f7e);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite;padding:0 10px}
@@ -117,6 +123,7 @@ main.show .panel:nth-child(2){animation-delay:.25s}main.show .panel:nth-child(3)
 .age{display:flex;align-items:center;justify-content:center;gap:12px;font:900 22px Nunito,sans-serif;margin:4px 0 12px}
 .six{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font:400 52px/1 Pacifico,cursive;color:#fff;background:radial-gradient(circle at 32% 28%,#8ff0ea,#16a7a8 55%,#0b6c78);box-shadow:inset -6px -8px 0 #0004,inset 6px 6px 10px #fff8,0 8px 18px #0b6c7866;animation:spin 6s ease-in-out infinite}
 @keyframes spin{50%{transform:rotate(8deg) scale(1.06)}}
+.tapme{margin:-4px 0 2px!important;font:900 14px Nunito,sans-serif;color:var(--teal);opacity:.8;animation:pulse 1.6s ease-in-out infinite}
 .lead{font-size:19px}
 .facts{display:grid;gap:10px;margin:18px 0;text-align:start}
 .fact{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:22px;padding:12px 16px}
@@ -138,7 +145,9 @@ main.show .panel:nth-child(2){animation-delay:.25s}main.show .panel:nth-child(3)
 .acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 </style>
 <section class="panel" id="hero">
-  <div class="mer"><video id="eliaVid" src="elia.mp4" poster="elia.webp" autoplay muted loop playsinline preload="auto" aria-label="Елия като русалка маха с ръка"></video></div>
+  <img id="hop" src="dolphin.webp" alt="">
+  <div class="mer" id="mer" role="button" tabindex="0" aria-label="Докосни Елия"><video id="eliaVid" src="elia.mp4" poster="elia.webp" autoplay muted loop playsinline preload="auto" aria-label="Елия като русалка маха с ръка"></video></div>
+  <p class="tapme">Докосни Елия!</p>
   <h1 class="name">Елия</h1>
   <div class="age"><span>навършва</span><span class="six">6</span><span>години!</span></div>
   <p class="lead">Ела на <b>вълшебно русалско парти</b> с игри, торта и много морски изненади!</p>
@@ -205,7 +214,7 @@ function loop(t){
     }else{p.x+=p.vx;p.y+=p.vy;p.vy+=.12;p.vx*=.98;p.rot+=.1;p.l-=p.d;
       if(p.l<=0||p.y>H+20){P.splice(i,1);continue}
       cx.globalAlpha=Math.min(1,p.l*1.5);cx.fillStyle=p.c;cx.save();cx.translate(p.x,p.y);cx.rotate(p.rot);
-      if(p.k==='s')star(p.r*1.6);else{cx.beginPath();cx.arc(0,0,p.r,0,7);cx.fill()}cx.restore();
+      if(p.k==='s')star(p.r*1.6);else if(p.k==='h'){const r=p.r*1.3;cx.rotate(-p.rot);cx.beginPath();cx.moveTo(0,r*.35);cx.bezierCurveTo(-r*1.2,-r*.5,-r*.4,-r*1.3,0,-r*.45);cx.bezierCurveTo(r*.4,-r*1.3,r*1.2,-r*.5,0,r*.35);cx.fill()}else{cx.beginPath();cx.arc(0,0,p.r,0,7);cx.fill()}cx.restore();
     }}
   cx.globalAlpha=1;requestAnimationFrame(loop);
 }
@@ -292,6 +301,21 @@ const _bell=bell;bell=(f,t,d)=>{if(!ac)try{ac=new (window.AudioContext||window.w
 $('cpBtn').addEventListener('click',e=>{e.stopPropagation();const m='Здравейте! Ще дойдем на рождения ден на Елия на 15 януари от 18:30 в PlayDay, Sofia Ring Mall!';
   const ok=()=>{$('cpBtn').textContent='Копирано! Постави го в чата с нас.'};
   try{navigator.clipboard.writeText(m).then(ok,()=>{$('cpBtn').textContent=m})}catch(_){$('cpBtn').textContent=m}});
+
+/* tap Elia: hearts, bubbles and a leaping dolphin */
+function hearts(x,y,n){for(let i=0;i<n;i++){const a=-Math.PI/2+(Math.random()-.5)*2.2,s=3+Math.random()*6;P.push({k:'h',x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,r:5+Math.random()*6,c:['#ff4f7e','#ff8fb1','#ffc2d6','#ff6fa0'][i%4],rot:0,l:1,d:.012+Math.random()*.008})}}
+let hopBusy=false;
+function tapElia(e){const m=$('mer'),r=m.getBoundingClientRect(),x=e&&e.clientX?e.clientX:r.left+r.width/2,y=e&&e.clientY?e.clientY:r.top+r.height*.4;
+  hearts(x,y,18);for(let i=0;i<10;i++)bubble(x+(Math.random()-.5)*80,y+20);
+  m.classList.remove('pop');void m.offsetWidth;m.classList.add('pop');
+  try{bell(N.G5,0,.35);setTimeout(()=>bell(N.E5*2,0,.35),140)}catch(_){}
+  if(hopBusy)return;hopBusy=true;const h=$('hop'),hr=$('hero').getBoundingClientRect(),w=hr.width;
+  const ml=r.left-hr.left,mt=r.top-hr.top;
+  h.style.setProperty('--x0',(ml-30)+'px');h.style.setProperty('--x1',(ml+r.width-80)+'px');h.style.setProperty('--xm',(ml+r.width/2-55)+'px');
+  h.style.setProperty('--y0',(mt+r.height*.55)+'px');h.style.setProperty('--ym',(mt-10)+'px');
+  h.classList.remove('go');void h.offsetWidth;h.classList.add('go');setTimeout(()=>{hopBusy=false;h.classList.remove('go')},1350)}
+$('mer').addEventListener('click',tapElia);
+$('mer').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tapElia()}});
 }
 </script>
 </body>
